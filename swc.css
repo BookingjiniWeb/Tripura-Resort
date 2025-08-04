@@ -1,0 +1,67 @@
+#mask {
+  position:absolute;
+  left:0;
+  top:0;
+  z-index:9000;
+  background-color:#26262c;
+  display:none;
+}  
+#boxes .window {
+  position:absolute;
+  left:0;
+  top:0;
+  width:440px;
+  height:850px;
+  display:none;
+  z-index:9999;
+  padding:20px;
+  border-radius: 5px;
+  text-align: center;
+}
+#boxes #dialog {
+  width:550px; 
+  height:auto;
+  padding: 10px 10px 10px 10px;
+  background-color:#ffffff;
+  font-size: 15pt;
+}
+
+.agree:hover{
+  background-color: #D1D1D1;
+}
+.popupoption:hover{
+	background-color:#D1D1D1;
+	color: green;
+}
+.popupoption2:hover{
+	color: red;
+}
+
+@media (min-width: 300px) and (max-width: 767px) {
+    
+  .img1{
+width: 100%;
+height: auto;
+}
+
+#boxes .window {
+position:absolute;
+left:0;
+top:0;
+width:450px;
+height:auto;
+display:none;
+z-index:9999;
+padding:10px;
+border-radius: 5px;
+text-align: center;
+}
+#boxes #dialog {
+width:90% !important; 
+height:auto;
+padding: 10px 10px 10px 10px;
+background-color:#ffffff;
+font-size: 15pt;
+    left: 20.4205px !important;
+}
+}
